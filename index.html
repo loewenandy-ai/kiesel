@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Die App darf keine Verbindung zu fremden Servern aufbauen: Gesundheitsdaten bleiben auf dem Gerät. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data: blob:; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kiesel">
+<meta name="format-detection" content="telephone=no">
+<title>Kiesel</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="view" aria-live="off"></main>
+<nav id="tabs" aria-label="Hauptbereiche"></nav>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status"></div>
+<input id="file" type="file" accept=".zip,.xml,application/zip,text/xml,application/xml" hidden>
+<input id="backup" type="file" accept=".json,application/json" hidden>
+<noscript>Kiesel braucht JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
